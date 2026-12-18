@@ -8,6 +8,8 @@ coverImage: "/images/posts/oito-dias-fritando-uma-rtx-3050/cover.svg"
 tags: ["IA local", "LLM", "Benchmark"]
 ---
 
+**[Abra o painel interativo do benchmark →](https://benchmark.nicolasoliveira.dev/)**
+
 Em alguns dias chegou a fazer 33 graus aqui na cidade. Eu já usava o notebook levantado num suporte e, à tarde, ainda colocava um ventilador da Honeywell do lado dele, soprando na lateral. É um pequenininho, praticamente de mesa, mas o bichinho é potente.
 
 E o engraçado é que eu coloquei a RTX 3050 no título e quem mais fez o meu Dell G15 sofrer foi o Tommy, que rodava no processador.
@@ -19,8 +21,6 @@ E o que eu fiz?
 Fui fazer as provas do Tommy de madrugada. De madrugada é mais frio.
 
 Durante o dia, o Smith e os Frogs faziam as provas deles na placa de vídeo. E nisso foram oito dias seguidos, sem parar, de 10 a 18 de novembro de 2026.
-
-[Explore o benchmark interativo de Tommy, Smith e dos Frogs](https://benchmark.nicolasoliveira.dev/).
 
 ## Mas pra que fazer isso?
 
