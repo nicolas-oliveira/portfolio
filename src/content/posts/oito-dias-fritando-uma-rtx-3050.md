@@ -4,7 +4,7 @@ date: 2026-12-18
 description: "Um experimento caseiro com 4 GB de VRAM, um ventilador de mesa e uma dúvida. Se um modelo tá ganhando, como é que eu sei que ele é melhor?"
 slug: "oito-dias-fritando-uma-rtx-3050"
 subtitle: "Um experimento caseiro com 4 GB de VRAM, um ventilador de mesa e uma dúvida. Se um modelo tá ganhando, como é que eu sei que ele é melhor?"
-coverImage: "/images/posts/default-banner.webp"
+coverImage: "/images/posts/oito-dias-fritando-uma-rtx-3050/cover.svg"
 tags: ["IA local", "LLM", "Benchmark"]
 ---
 
@@ -111,6 +111,10 @@ Depois das correções, congelei a régua da V4. Quando abrimos os nomes, ficou 
 | Tommy | K37 | Qwen3.6-35B-A3B | 170 de 180 | Aprovado |
 | Smith | K27 | Qwen3.5-4B | 163 de 189 | Aprovado |
 | Frog | R019 | Arch-Function-1.5B | 17 de 80 | Reprovado |
+
+![Pódio do Tommy no Benchmark V4](/images/posts/oito-dias-fritando-uma-rtx-3050/podio-tommy-v4.webp)
+
+![Pódio do Smith no Benchmark V4](/images/posts/oito-dias-fritando-uma-rtx-3050/podio-smith-v4.webp)
 
 Esses totais do Tommy e do Smith já incluem as tarefas práticas que eu vou mostrar mais à frente. Cada um fez a prova do seu papel. Se você quiser saber quem ganhou de quem, compare os candidatos dentro da mesma categoria.
 

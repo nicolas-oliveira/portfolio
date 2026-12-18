@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Um chip com ventoinha, em amarelo sobre fundo escuro</title>
+  <rect width="1200" height="630" fill="#121212"/>
+  <path fill="#ff1c19" d="M0 0h1200v8H0z"/>
+  <path fill="#ffe62b" d="M0 622h1200v8H0z"/>
+  <g transform="translate(600 315)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#ffe62b" stroke-width="7">
+      <rect x="-98" y="-98" width="196" height="196" rx="28"/>
+      <path d="M-49-98v-22m49 22v-22m49 22v-22M-49 98v22M0 98v22m49-22v22M-98-49h-22m22 49h-22m22 49h-22M98-49h22M98 0h22m-22 49h22"/>
+      <circle r="63" stroke-width="4"/>
+    </g>
+    <g fill="#ffe62b">
+      <path id="blade" d="M8-14c-9-15-10-27-4-36 4-6 13-7 20-2 14 10 19 24 17 34-2 9-14 12-23 11Z"/>
+      <use href="#blade" transform="rotate(90)"/>
+      <use href="#blade" transform="rotate(180)"/>
+      <use href="#blade" transform="rotate(270)"/>
+      <circle r="12" fill="#121212"/>
+      <circle r="7" fill="#ff1c19"/>
+    </g>
+  </g>
+</svg>
