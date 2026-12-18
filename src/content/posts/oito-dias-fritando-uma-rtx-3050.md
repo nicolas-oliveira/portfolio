@@ -20,6 +20,8 @@ Fui fazer as provas do Tommy de madrugada. De madrugada é mais frio.
 
 Durante o dia, o Smith e os Frogs faziam as provas deles na placa de vídeo. E nisso foram oito dias seguidos, sem parar, de 10 a 18 de novembro de 2026.
 
+[Explore o benchmark interativo de Tommy, Smith e dos Frogs](https://benchmark.nicolasoliveira.dev/).
+
 ## Mas pra que fazer isso?
 
 Primeiro, antes de tudo, eu sou curioso.
