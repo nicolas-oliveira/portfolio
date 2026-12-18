@@ -199,6 +199,46 @@ export const MarkdownContainer = styled.div`
       }
     }
 
+    > p:first-child a[href="https://benchmark.nicolasoliveira.dev/"] {
+      box-sizing: border-box;
+      display: flex;
+      width: 100%;
+      min-height: 64px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px clamp(14px, 4vw, 26px);
+      border: 1px solid #f51919;
+      border-left: 4px solid #f51919;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 13px), calc(100% - 13px) 100%, 0 100%);
+      background: linear-gradient(102deg, #391719, #231919 70%, #171111);
+      color: #fee715;
+      font-size: clamp(1rem, 2.4vw, 1.3rem);
+      font-weight: 800;
+      letter-spacing: 0.045em;
+      line-height: 1.3;
+      text-transform: uppercase;
+      text-decoration: none;
+
+      &::after {
+        content: '↗' / '';
+        flex: 0 0 auto;
+        font-size: 1.55em;
+        line-height: 1;
+      }
+
+      &:hover, &:focus-visible {
+        background: #49191b;
+        color: #fff;
+        text-shadow: none;
+        box-shadow: inset 0 0 0 2px #fee715;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        transition: none;
+      }
+    }
+
     blockquote {
       border-left: 4px solid #f51919;
       color: #aaa;

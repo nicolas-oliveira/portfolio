@@ -8,7 +8,7 @@ coverImage: "/images/posts/oito-dias-fritando-uma-rtx-3050/cover.svg"
 tags: ["IA local", "LLM", "Benchmark"]
 ---
 
-**[Abra o painel interativo do benchmark →](https://benchmark.nicolasoliveira.dev/)**
+**[Explore o painel interativo do benchmark](https://benchmark.nicolasoliveira.dev/)**
 
 Em alguns dias chegou a fazer 33 graus aqui na cidade. Eu já usava o notebook levantado num suporte e, à tarde, ainda colocava um ventilador da Honeywell do lado dele, soprando na lateral. É um pequenininho, praticamente de mesa, mas o bichinho é potente.
 
