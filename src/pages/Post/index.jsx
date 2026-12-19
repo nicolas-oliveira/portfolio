@@ -8,6 +8,7 @@ import 'github-markdown-css/github-markdown-dark.css';
 import { IoIosArrowBack } from 'react-icons/io/index.js';
 import { getArticleById } from '../../services/blog';
 import { useSEO } from '../../hooks/useSEO';
+import BenchmarkPodium, { getPodium } from './BenchmarkPodium';
 import {
   PageContainer,
   NavHeader,
@@ -154,6 +155,13 @@ export default function Post() {
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
             components={{
+              p({ node, children, ...props }) {
+                const [child] = node?.children ?? [];
+                const podium = node?.children.length === 1 && child.tagName === 'img'
+                  ? getPodium(child.properties?.src)
+                  : null;
+                return podium ? <BenchmarkPodium podium={podium} /> : <p {...props}>{children}</p>;
+              },
               pre(props) {
                 return <>{props.children}</>;
               },

@@ -199,7 +199,7 @@ export const MarkdownContainer = styled.div`
       }
     }
 
-    > p:first-child a[href="https://benchmark.nicolasoliveira.dev/"] {
+    > p > strong > a[href="https://benchmark.nicolasoliveira.dev/"] {
       box-sizing: border-box;
       display: flex;
       width: 100%;

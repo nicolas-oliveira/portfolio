@@ -8,7 +8,17 @@ coverImage: "/images/posts/oito-dias-fritando-uma-rtx-3050/cover.svg"
 tags: ["IA local", "LLM", "Benchmark"]
 ---
 
+O meu Dell G15 saiu de oito dias de teste com dois modelos escolhidos e uma vaga em aberto. O Tommy, que eu queria como revisor, acertou 170 de 180 na CPU. O Smith, que ia pegar código e logs na RTX 3050 de 4 GB, acertou 163 de 189. Pro Frog, que ia cuidar das tarefas pequenas, ninguém passou.
+
+Cada pódio compara candidatos ao mesmo papel. As provas do Tommy e do Smith eram diferentes, então não dá pra usar as duas porcentagens pra dizer qual dos dois é melhor. Dá pra ver quem ficou na frente em cada prova.
+
+![Pódio do Tommy no Benchmark V4](/images/posts/oito-dias-fritando-uma-rtx-3050/podio-tommy-v4.webp)
+
+![Pódio do Smith no Benchmark V4](/images/posts/oito-dias-fritando-uma-rtx-3050/podio-smith-v4.webp)
+
 **[Explore o painel interativo do benchmark](https://benchmark.nicolasoliveira.dev/)**
+
+Antes de confiar nesses pódios, eu tive que conferir quem dava a nota. Meu avaliador chegou a marcar como alucinação uma resposta que citava exatamente o que estava no documento. Mas o primeiro problema daqueles oito dias foi bem menos elegante: o calor.
 
 Em alguns dias chegou a fazer 33 graus aqui na cidade. Eu já usava o notebook levantado num suporte e, à tarde, ainda colocava um ventilador da Honeywell do lado dele, soprando na lateral. É um pequenininho, praticamente de mesa, mas o bichinho é potente.
 
@@ -104,7 +114,7 @@ E pros **Frogs** eu deixei o que, pra mim, era o mais simples. Alterar um campo 
 
 Eu dirigi o experimento. O Claude Code e o Antigravity me ajudaram a desenvolver os testes, e o ChatGPT e o Gemini, a revisar. Quem dava a nota era um script. Durante o benchmark, não treinei nem fiz ajuste fino em nenhum dos candidatos.
 
-Depois das correções, congelei a régua da V4. Quando abrimos os nomes, ficou assim.
+Depois das correções, congelei a régua da V4. Os pódios lá de cima mostram quem ficou na frente. Aqui está quem passou e quem ficou com a vaga em aberto.
 
 | Papel | Código | Modelo | Acertos de conteúdo | Resultado na V4 |
 |---|---|---|---|---|
@@ -112,11 +122,7 @@ Depois das correções, congelei a régua da V4. Quando abrimos os nomes, ficou 
 | Smith | K27 | Qwen3.5-4B | 163 de 189 | Aprovado |
 | Frog | R019 | Arch-Function-1.5B | 17 de 80 | Reprovado |
 
-![Pódio do Tommy no Benchmark V4](/images/posts/oito-dias-fritando-uma-rtx-3050/podio-tommy-v4.webp)
-
-![Pódio do Smith no Benchmark V4](/images/posts/oito-dias-fritando-uma-rtx-3050/podio-smith-v4.webp)
-
-Esses totais do Tommy e do Smith já incluem as tarefas práticas que eu vou mostrar mais à frente. Cada um fez a prova do seu papel. Se você quiser saber quem ganhou de quem, compare os candidatos dentro da mesma categoria.
+Os totais do Tommy e do Smith já incluem as tarefas práticas que eu vou mostrar mais à frente.
 
 ## E o que esse cara tá fazendo no pódio?
 
