@@ -5,7 +5,7 @@
   <path fill="#ffe62b" d="M0 622h1200v8H0z"/>
   <g transform="translate(600 315)" stroke-linecap="round" stroke-linejoin="round">
     <g fill="none" stroke="#ffe62b" stroke-width="4.5" opacity=".68">
-      <path d="M-108-72 0-108m-108 36L0-36m-108-36L0 36M-108 0 0-108M-108 0 0-36M-108 0 0 36M-108 0 0 108M-108 72 0-36m-108 72L0 36m-108 36L0 108"/>
+      <path d="M-108 -72 L0 -108 M-108 -72 L0 -36 M-108 -72 L0 36 M-108 0 L0 -108 M-108 0 L0 -36 M-108 0 L0 36 M-108 0 L0 108 M-108 72 L0 -36 M-108 72 L0 36 M-108 72 L0 108"/>
       <path d="M0-108 108-54M0-108 108 54M0-36 108-54M0-36 108 54M0 36 108-54M0 36 108 54M0 108 108-54M0 108 108 54"/>
     </g>
     <g fill="none" stroke="#ff1c19" stroke-width="6">
