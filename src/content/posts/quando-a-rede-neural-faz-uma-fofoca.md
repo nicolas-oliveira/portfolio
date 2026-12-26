@@ -4,7 +4,7 @@ date: 2026-12-26
 description: "Um experimento interativo com redes neurais, desenho, pesos e a fofoca que volta pelas camadas."
 slug: "quando-a-rede-neural-faz-uma-fofoca"
 subtitle: "Um experimento interativo com redes neurais, desenho, pesos e a fofoca que volta pelas camadas."
-coverImage: "/images/posts/quando-a-rede-neural-faz-uma-fofoca/imagem-11.webp"
+coverImage: "/images/posts/quando-a-rede-neural-faz-uma-fofoca/cover.svg"
 tags: ["IA", "Redes neurais", "Python"]
 ---
 
